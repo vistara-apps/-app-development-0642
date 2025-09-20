@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(220, 20%, 98%);
+  --surface: hsl(220, 20%, 100%);
+  --primary: hsl(210, 90%, 45%);
+  --accent: hsl(140, 70%, 50%);
+  --text-primary: hsl(220, 20%, 15%);
+  --text-secondary: hsl(220, 20%, 40%);
+}
+
+body {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.node-drag {
+  cursor: grab;
+}
+
+.node-drag:active {
+  cursor: grabbing;
+}
+
+.react-flow__edge-path {
+  stroke: var(--primary);
+  stroke-width: 2;
+}
+
+.react-flow__handle {
+  background: var(--primary);
+  border: 2px solid var(--surface);
+}
+
+.glow-effect {
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.3);
+}
